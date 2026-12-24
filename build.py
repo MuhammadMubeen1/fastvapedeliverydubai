@@ -43,7 +43,7 @@ PIMG = {"Voopoo Drag 6 Kit":"voopoo-drag-6","OXVA Xlim":"oxva-xlim","Uwell Calib
   "Pod Salt 10K Puffs":"pod-salt-10k","HQD Cuvie Slick 6000 Puffs 2%":"hqd-6000","Ghost Pro 3500 Puffs":"ghost-pro-3500","Elf Bar BC10000":"elf-bar-bc10k"}
 MULTI = ["Al Fakher","Elf Bar","Lost Mary","Geek Bar","Pod Salt"]
 def brand(n): return next((m for m in MULTI if n.startswith(m)), n.split()[0])
-BRANDS = ["Elf Bar","Vozol","Ghost","Al Fakher","Crown Bar","HQD","Pod Salt","Lost Mary","Geek Bar Pulse","Waka","Nasty","Silvaper","Tugboat","Yuoto","iGet","Ignite","Mazaya","Kief","Vaporesso","Uwell Caliburn","OXVA Xlim","Voopoo","Pod Systems","Refillable Vapes","E-Liquid"]
+BRANDS = ["Elf Bar","Vozol","Ghost","Al Fakher Crown Bar","HQD","Geek Bar","Waka","Pod Salt","Nasty","Silvaper","Lost Mary","Tugboat","Yuoto","iGet","Ignite","Mazaya Shisha Vape","Kief Shisha Vape","Vaporesso","Uwell Caliburn","OXVA Xlim","Voopoo","Pod Systems","Refillable Vapes","E-Liquid"]
 def pimg(n,c):
     k=PIMG.get(n)
     return (f"images/products/{k}.webp",True) if k and os.path.exists(f"images/products/{k}.webp") else (f"images/{c['img']}.webp",False)
@@ -116,7 +116,7 @@ def home():
     t="Fast Vape Delivery Dubai | 29-Min Express Delivery & Best Prices"
     d="Order 100% authentic vapes in Dubai with 29-minute express delivery. Al Fakher Crown Bar, Elf Bar, Vozol, Pod Systems & more. Free delivery on box & bulk orders! Call/WhatsApp: 052 362 3205."
     return head(t,d,"/",sch)+top()+f"""<main><section class="hero wrap"><div class="vid"><img src="images/hero-poster.webp" alt="Real product photos – authentic vapes with retail boxes – Al Fakher Crown Bar, Vozol, Elf Bar, Ghost, HQD, Lost Mary, Vaporesso, OXVA Xlim, Voopoo, Uwell Caliburn – Vape Delivery Dubai" width="1600" height="600" fetchpriority="high"><video autoplay muted loop playsinline poster="images/hero-poster.webp" aria-hidden="true"><source src="images/hero.mp4" type="video/mp4"></video></div>
-<h2 class="brands-h">🔥 Products We Have In Stock</h2><div class="marquee" aria-label="Brands in stock"><div class="track">{''.join(f'<span>{b}</span>' for b in BRANDS*2)}</div></div>
+<h2 class="brands-h">🔥 Products We Have In Stock</h2><div class="marquee"><p class="track">{''.join(f'<span>{b}</span>' for b in BRANDS)}</p></div>
 <h1>fastvapedeliverydubai.com</h1><h2 class="off">🚚 FREE Delivery on Full Box &amp; Bulk Orders (No Delivery Charge!) | ⚡ 29-Minute Express Delivery Across Dubai | Call / WhatsApp: {PH_DISP}</h2>
 <a class="cta" data-track="whatsapp" href="https://wa.me/{PH_WA}">💬 Order via WhatsApp: {PH_DISP}</a></section>
 <section class="wrap"><h2 class="sel">⚡ SELECT VAPE CATEGORY</h2><p class="hint">(Click to View All Products &amp; Prices)</p>

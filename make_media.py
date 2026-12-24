@@ -15,9 +15,11 @@ COLLAGES = {
     "pod":        ((1800, 560), ["voopoo-drag-6", "oxva-xlim", "uwell-caliburn-g5-lite"]),
 }
 # hero video slides (real photos only)
-SLIDES = [["crown-bar-60k", "mazaya-80k", "kief-35k"], ["elf-bar-bc10k", "vozol-star-40k", "geek-bar-pulse"],
-          ["waka-50k", "elf-bar-ice-king", "tugboat-12k"], ["iget-bar-pro", "lost-mary-35k", "yuoto-2500"],
-          ["voopoo-drag-6", "oxva-xlim", "uwell-caliburn-g5-lite"]]
+ORDER = ["crown-bar-60k", "crown-bar-40k", "al-fakher-crystal-8k", "mazaya-80k", "mazaya-50k", "kief-35k",
+         "elf-bar-bc10k", "geek-bar-pulse", "ghost-pro-3500", "hqd-6000", "pod-salt-10k", "nasty-8k", "silvaper-sv-24k",
+         "vozol-star-40k", "waka-50k", "elf-bar-ice-king", "tugboat-12k", "lost-mary-35k", "yuoto-2500", "hqd-1200-black-ice",
+         "iget-bar-pro", "ignite-v300", "hqd-zero-8k", "voopoo-drag-6", "oxva-xlim", "uwell-caliburn-g5-lite"]
+SLIDES = [ORDER[i:i + 3] for i in range(0, len(ORDER), 3)]  # every real photo appears in the hero video
 HW, HH = 1600, 600  # hero size
 
 def edge_color(im):
@@ -66,7 +68,7 @@ os.makedirs("/tmp/fv", exist_ok=True)
 for i, s in enumerate(slides): s.save(f"/tmp/fv/s{i}.png")
 
 if shutil.which("ffmpeg") and len(slides) > 1:
-    D, X = 2.6, 0.5  # seconds per slide, crossfade
+    D, X = 2.2, 0.4  # seconds per slide, crossfade
     inputs = []
     for i in list(range(len(slides))) + [0]: inputs += ["-loop", "1", "-t", str(D), "-i", f"/tmp/fv/s{i}.png"]
     n = len(slides) + 1; f = ""; last = "0:v"
@@ -74,6 +76,6 @@ if shutil.which("ffmpeg") and len(slides) > 1:
         f += f"[{last}][{i}:v]xfade=transition=fade:duration={X}:offset={i * (D - X):.2f}[x{i}];"; last = f"x{i}"
     f += f"[{last}]scale=1280:480:flags=lanczos,fps=24,format=yuv420p[v]"; T = f"{(n - 1) * (D - X):.2f}"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", f, "-map", "[v]", "-t", T,
-                    "-c:v", "libx264", "-crf", "27", "-preset", "veryslow", "-tune", "stillimage", "-pix_fmt", "yuv420p",
+                    "-c:v", "libx264", "-crf", "31", "-preset", "veryslow", "-tune", "stillimage", "-pix_fmt", "yuv420p",
                     "-movflags", "+faststart", "-an", "images/hero.mp4"], check=True)
 print("media done:", len(prods), "products; mp4", os.path.getsize("images/hero.mp4"))

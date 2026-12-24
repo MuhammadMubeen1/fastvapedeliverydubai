@@ -11,10 +11,8 @@ header{display:flex;align-items:center;justify-content:space-between;gap:10px;pa
 #res a{display:flex;justify-content:space-between;padding:8px;border-bottom:1px solid #222}
 .vid{position:relative;border-radius:14px;overflow:hidden;margin-top:8px;border:1px solid #222;aspect-ratio:1600/600;background:#000}.vid img{width:100%;height:100%;object-fit:cover}
 .brands-h{text-align:center;font-size:clamp(16px,3.5vw,22px);margin:16px 0 8px;color:#F59E0B;letter-spacing:.5px}
-.marquee{overflow:hidden;border:1px solid #F59E0B44;border-radius:10px;background:#101015;padding:9px 0;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.track{display:flex;width:max-content;gap:10px;animation:mq 45s linear infinite}.track span{white-space:nowrap;background:#10B98122;border:1px solid #10B98166;color:#d1fae5;padding:5px 12px;border-radius:20px;font-size:13px;font-weight:600}
-.marquee:hover .track{animation-play-state:paused}@keyframes mq{to{transform:translateX(-50%)}}
-@media(prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}}
+.marquee{border:1px solid #F59E0B44;border-radius:10px;background:#101015;padding:10px}
+.track{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin:0}.track span{white-space:nowrap;background:#10B98122;border:1px solid #10B98166;color:#d1fae5;padding:4px 11px;border-radius:20px;font-size:13px;font-weight:600}
 .prod img.sq{aspect-ratio:1;object-fit:contain;background:#fff}.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 h1{font-size:clamp(24px,5vw,38px);text-align:center;margin:18px 0 6px}
 h2{margin:28px 0 10px}.off{font-size:14px;font-weight:400;color:#F59E0B;text-align:center;margin:0 0 16px}
