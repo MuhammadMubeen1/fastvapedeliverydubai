@@ -69,7 +69,7 @@ def head(title, desc, path, schema):
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}"><link rel="canonical" href="{D}{path}">
 <meta name="robots" content="index,follow"><meta name="theme-color" content="#0B0B0F">
-<meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:url" content="{D}{path}"><meta property="og:image" content="{D}/images/hero.webp">
+<meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:url" content="{D}{path}"><meta property="og:image" content="{D}/images/hero-poster.webp">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{GA}');</script>
@@ -77,7 +77,7 @@ def head(title, desc, path, schema):
 
 def local_biz():
     return {"@type":"LocalBusiness","@id":D+"/#biz","name":"Fast Vape Delivery Dubai","url":D,"telephone":"+971523623205",
-            "image":D+"/images/hero.webp","priceRange":"AED 29 - AED 94","address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"},
+            "image":D+"/images/hero-poster.webp","priceRange":"AED 29 - AED 94","address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"},
             "areaServed":[{"@type":"City","name":a} for a in AREAS],"openingHours":"Mo-Su 00:00-23:59",
             "paymentAccepted":"Cash, Credit Card, Bank Transfer"}
 def faq_schema():
@@ -106,7 +106,7 @@ def card(c, home=True):
     u = c["slug"]; bd = f'<span class="bd">{c["badge"]}</span>' if c["badge"] else ""
     names = " · ".join(n for n,_ in c["items"])
     extra = '<div class="pods"><span>🎁 Extra Pod Free with Device</span><span>💧 E-Liquid Available</span></div>' if c["img"]=="pod" else ""
-    return f"""<article class="cat {c['img']}">{bd}{extra}<a href="{u}"><img loading="lazy" src="images/{c['img']}.webp" alt="{c['short']} Dubai – authentic retail boxes and devices" width="656" height="170"></a>
+    return f"""<article class="cat {c['img']}">{bd}{extra}<a href="{u}"><img loading="lazy" src="images/{c['img']}.webp" alt="{c['short']} Dubai – authentic retail boxes and devices" width="{1800 if c['img']=='pod' else 1200}" height="{560 if c['img']=='pod' else 480}"></a>
 <h3>{c['name']}</h3><p class="sub">{names}</p><a class="btn" href="{u}">👉 Click to View All Products &amp; Prices</a>
 <a class="btn g" data-track="whatsapp" href="{wa('Hi, I want to order from '+c['short']+' category')}">💬 Order on WhatsApp</a></article>"""
 
@@ -114,7 +114,7 @@ def home():
     sch = {"@context":"https://schema.org","@graph":[local_biz(),faq_schema(),{"@type":"WebSite","url":D,"name":"Fast Vape Delivery Dubai"}]}
     t="Fast Vape Delivery Dubai | 29-Min Express Delivery & Best Prices"
     d="Order 100% authentic vapes in Dubai with 29-minute express delivery. Al Fakher Crown Bar, Elf Bar, Vozol, Pod Systems & more. Free delivery on box & bulk orders! Call/WhatsApp: 052 362 3205."
-    return head(t,d,"/",sch)+top()+f"""<main><section class="hero wrap"><div class="vid"><img src="images/hero-poster.webp" alt="Authentic vapes with retail boxes – Al Fakher Crown Bar, Vozol, Elf Bar, Ghost, HQD, Lost Mary, Vaporesso, OXVA Xlim, Voopoo, Uwell Caliburn – Vape Delivery Dubai" width="1280" height="480" fetchpriority="high"><video autoplay muted loop playsinline poster="images/hero-poster.webp" aria-hidden="true"><source src="images/hero.mp4" type="video/mp4"><source src="images/hero.webm" type="video/webm"></video></div>
+    return head(t,d,"/",sch)+top()+f"""<main><section class="hero wrap"><div class="vid"><img src="images/hero-poster.webp" alt="Real product photos – authentic vapes with retail boxes – Al Fakher Crown Bar, Vozol, Elf Bar, Ghost, HQD, Lost Mary, Vaporesso, OXVA Xlim, Voopoo, Uwell Caliburn – Vape Delivery Dubai" width="1600" height="600" fetchpriority="high"><video autoplay muted loop playsinline poster="images/hero-poster.webp" aria-hidden="true"><source src="images/hero.mp4" type="video/mp4"></video></div>
 <h2 class="brands-h">🔥 Products We Have In Stock</h2><div class="marquee" aria-label="Brands in stock"><div class="track">{''.join(f'<span>{b}</span>' for b in BRANDS*2)}</div></div>
 <h1>fastvapedeliverydubai.com</h1><h2 class="off">🚚 FREE Delivery on Full Box &amp; Bulk Orders (No Delivery Charge!) | ⚡ 29-Minute Express Delivery Across Dubai | Call / WhatsApp: {PH_DISP}</h2>
 <a class="cta" data-track="whatsapp" href="https://wa.me/{PH_WA}">💬 Order via WhatsApp: {PH_DISP}</a></section>
@@ -129,7 +129,7 @@ def catpage(c):
         src,real = pimg(nm,c)
         prods.append({"@type":"Product","name":f"{nm} Vape Dubai","brand":{"@type":"Brand","name":brand(n)},"image":f"{D}/{src}",
           "description":details(nm,c),"offers":{"@type":"Offer","priceCurrency":"AED","price":str(p),"availability":"https://schema.org/InStock","url":f"{D}/{c['slug']}"}})
-        cards.append(f"""<article class="prod" data-name="{nm}"><img loading="lazy" {'class="sq" ' if real else ''}src="{src}" alt="{nm} Vape Delivery Dubai – retail box and device" width="{600 if real else 656}" height="{600 if real else 170}">
+        cards.append(f"""<article class="prod" data-name="{nm}"><img loading="lazy" {'class="sq" ' if real else ''}src="{src}" alt="{nm} Vape Delivery Dubai – retail box and device" width="800" height="800">
 <h3>{nm}</h3><div class="price">{p} AED</div><p class="stock">✔ All Popular Flavors in Stock</p>
 <a class="btn g" data-track="whatsapp" href="{wa(f'Hi, I want to order {nm} – {p} AED')}">💬 Order on WhatsApp</a>
 <details><summary>Product Details ▼</summary><p>{details(nm,c)}</p></details></article>""")
