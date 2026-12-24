@@ -61,7 +61,8 @@ def wa(text): return f"https://wa.me/{PH_WA}?text={urllib.parse.quote(text)}"
 def slugify(s): return "".join(c.lower() if c.isalnum() else "-" for c in s).strip("-").replace("--","-")
 
 def details(name, c):
-    return (f"{name} is an authentic {c['short'].lower()} available for fast delivery in Dubai. Each device arrives in its official retail box, "
+    alias = " (also searched as Ignight)" if name.startswith("Ignite") else ""
+    return (f"{name}{alias} is an authentic {c['short'].lower()} available for fast delivery in Dubai. Each device arrives in its official retail box, "
             f"so you can be sure of genuine quality, consistent flavour and reliable performance. This range is {c['nic']}, with all popular flavors in stock. "
             f"Order on WhatsApp for 29-minute express delivery across Dubai, with free delivery on box and bulk orders. Pay by cash, card or bank transfer. Adults 18+ only.")
 
@@ -150,6 +151,7 @@ w("images/favicon.svg",'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 
 urls=["/"]+["/"+c["slug"] for c in CATS]
 w("sitemap.xml",'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+"".join(f"<url><loc>{D}{u}</loc><lastmod>2026-12-21</lastmod><priority>{'1.0' if u=='/' else '0.8'}</priority></url>" for u in urls)+"</urlset>")
 w("robots.txt",f"User-agent: *\nAllow: /\nSitemap: {D}/sitemap.xml\n")
-w("search.json", json.dumps([{"n":n,"p":p,"u":c["slug"]} for c in CATS for n,p in c["items"]]))
+ALIAS={"Ignite V300":" (Ignight)"}
+w("search.json", json.dumps([{"n":n+ALIAS.get(n,""),"p":p,"u":c["slug"]} for c in CATS for n,p in c["items"]]))
 w(".htaccess","RewriteEngine On\nRewriteCond %{HTTPS} off\nRewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]\nRewriteCond %{REQUEST_FILENAME}.html -f\nRewriteRule ^([^.]+)$ $1.html [L]\n<IfModule mod_expires.c>\nExpiresActive On\nExpiresByType image/webp \"access plus 1 year\"\nExpiresByType text/css \"access plus 1 month\"\nExpiresByType application/javascript \"access plus 1 month\"\n</IfModule>\n")
 print("built")
