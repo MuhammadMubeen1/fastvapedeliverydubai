@@ -10,12 +10,12 @@ CATS = [
   title="Disposable Vape Dubai | Elf Bar, Ghost, HQD – From 39 AED",
   desc="Buy authentic disposable vape in Dubai: Elf Bar, Ghost, HQD, Pod Salt, Geek Bar Pulse from 39 AED. 29-minute delivery. Free on box & bulk orders. Call 052 362 3205.",
   h1="Disposable Vape Dubai – Original Brands, 29-Min Delivery", nic="up to 2% nicotine",
-  items=[("Elf Bar",39),("Ghost",39),("HQD",44),("Pod Salt",44),("Nasty",39),("Waka",49),("Silvaper",39),("Geek Bar Pulse",49)]),
+  items=[("Elf Bar BC10000",39),("Ghost Pro 3500 Puffs",39),("HQD Cuvie Slick 6000 Puffs 2%",44),("Pod Salt 10K Puffs",44),("Nasty 8K",39),("Waka 50K 2%",49),("Silvaper SV 24K",39),("Geek Bar Pulse",49)]),
  dict(slug="strong-vape-dubai", name="STRONG VAPE (5% NICOTINE)", short="Strong Vape", img="strong", badge="🔥 Strong 5%",
   title="Strong Vape Dubai | 5% Nicotine Vozol, Lost Mary – 29 AED+",
   desc="Order strong 5% nicotine vapes in Dubai: Vozol, Waka, Tugboat, Yuoto, Lost Mary, Elf Bar Ice King, iGet & Ignite from 29 AED. Express 29-min delivery. WhatsApp now.",
   h1="Strong Vape Dubai – 5% Nicotine Original Devices", nic="5% nicotine",
-  items=[("Vozol",44),("Waka 50K",49),("Tugboat 12K",39),("Yuoto 2500 Puffs",29),("HQD 1200 Puffs Black Ice",29),("Lost Mary 35K",44),("Elf Bar Ice King 30K / 40K",49),("iGet Bar Pro",49),("Ignite V300",54)]),
+  items=[("Vozol Star 40K",44),("Waka 50K",49),("Tugboat 12K",39),("Yuoto 2500 Puffs",29),("HQD 1200 Puffs Black Ice",29),("Lost Mary 35K",44),("Elf Bar Ice King 30K / 40K",49),("iGet Bar Pro",49),("Ignite V300",54)]),
  dict(slug="shisha-crown-bar-dubai", name="SHISHA VAPE & CROWN BAR", short="Shisha Vape & Crown Bar", img="shisha", badge="⭐ Best Seller",
   title="Al Fakher Crown Bar Dubai | Shisha Vape 40K–80K | 44 AED+",
   desc="Al Fakher Crown Bar Dubai: 60K, 8K, Crystal 40K, Mazaya 50,000 & 80,000 and Kief 35,000 shisha vapes from 44 AED. 100% original, 29-minute delivery. Call 052 362 3205.",
@@ -38,7 +38,9 @@ PIMG = {"Voopoo Drag 6 Kit":"voopoo-drag-6","OXVA Xlim":"oxva-xlim","Uwell Calib
   "Al Fakher Crystal 8K Vape":"al-fakher-crystal-8k","Al Fakher Crown Bar 40K Shisha Vape":"crown-bar-40k","Al Fakher Crown Bar 60K Shisha Vape":"crown-bar-60k",
   "HQD Zero Nicotine 8K":"hqd-zero-8k","Ignite V300":"ignite-v300","iGet Bar Pro":"iget-bar-pro","Elf Bar Ice King 30K / 40K":"elf-bar-ice-king",
   "Lost Mary 35K":"lost-mary-35k","HQD 1200 Puffs Black Ice":"hqd-1200-black-ice","Yuoto 2500 Puffs":"yuoto-2500","Tugboat 12K":"tugboat-12k",
-  "Waka 50K":"waka-50k","Waka":"waka-50k"}
+  "Waka 50K":"waka-50k","Waka 50K 2%":"waka-50k-2",
+  "Vozol Star 40K":"vozol-star-40k","Geek Bar Pulse":"geek-bar-pulse","Silvaper SV 24K":"silvaper-sv-24k","Nasty 8K":"nasty-8k",
+  "Pod Salt 10K Puffs":"pod-salt-10k","HQD Cuvie Slick 6000 Puffs 2%":"hqd-6000","Ghost Pro 3500 Puffs":"ghost-pro-3500","Elf Bar BC10000":"elf-bar-bc10k"}
 MULTI = ["Al Fakher","Elf Bar","Lost Mary","Geek Bar","Pod Salt"]
 def brand(n): return next((m for m in MULTI if n.startswith(m)), n.split()[0])
 BRANDS = ["Elf Bar","Vozol","Ghost","Al Fakher","Crown Bar","HQD","Pod Salt","Lost Mary","Geek Bar Pulse","Waka","Nasty","Silvaper","Tugboat","Yuoto","iGet","Ignite","Mazaya","Kief","Vaporesso","Uwell Caliburn","OXVA Xlim","Voopoo","Pod Systems","Refillable Vapes","E-Liquid"]

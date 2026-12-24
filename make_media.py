@@ -10,11 +10,12 @@ BG = (11, 11, 15)
 COLLAGES = {
     "pod": ["voopoo-drag-6", "oxva-xlim", "uwell-caliburn-g5-lite"],
     "shisha": ["crown-bar-60k", "crown-bar-40k", "al-fakher-crystal-8k", "mazaya-80k", "kief-35k"],
-    "strong": ["waka-50k", "elf-bar-ice-king", "tugboat-12k", "lost-mary-35k", "ignite-v300"],
+    "strong": ["vozol-star-40k", "waka-50k", "elf-bar-ice-king", "tugboat-12k", "lost-mary-35k"],
+    "disposable": ["elf-bar-bc10k", "geek-bar-pulse", "hqd-6000", "nasty-8k", "silvaper-sv-24k"],
     "zero": ["hqd-zero-8k"],
 }
 # hero video slides (after the brand lineup slide)
-SLIDES = [["crown-bar-60k", "mazaya-80k", "kief-35k"], ["waka-50k", "elf-bar-ice-king", "tugboat-12k"],
+SLIDES = [["elf-bar-bc10k", "vozol-star-40k", "geek-bar-pulse"], ["crown-bar-60k", "mazaya-80k", "kief-35k"], ["waka-50k", "elf-bar-ice-king", "tugboat-12k"],
           ["iget-bar-pro", "lost-mary-35k", "yuoto-2500"], ["voopoo-drag-6", "oxva-xlim", "uwell-caliburn-g5-lite"]]
 
 def edge_color(im):
@@ -66,7 +67,7 @@ if shutil.which("ffmpeg") and len(slides) > 1:
         f += f"[{last}][{i}:v]xfade=transition=fade:duration={X}:offset={i * (D - X):.2f}[x{i}];"; last = f"x{i}"
     f += f"[{last}]fps=24,format=yuv420p[v]"; T = f"{(n - 1) * (D - X):.2f}"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", f, "-map", "[v]", "-t", T,
-                    "-c:v", "libvpx-vp9", "-crf", "42", "-b:v", "0", "-row-mt", "1", "-an", "images/hero.webm"], check=True)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "images/hero.webm", "-c:v", "libx264", "-crf", "30", "-preset", "slow",
+                    "-c:v", "libvpx-vp9", "-crf", "44", "-b:v", "0", "-row-mt", "1", "-an", "images/hero.webm"], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "images/hero.webm", "-c:v", "libx264", "-crf", "31", "-preset", "slow",
                     "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-an", "images/hero.mp4"], check=True)
 print("media done:", len(prods), "products; webm", os.path.getsize("images/hero.webm"), "mp4", os.path.getsize("images/hero.mp4"))
