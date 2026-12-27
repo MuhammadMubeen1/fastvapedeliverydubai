@@ -36,8 +36,11 @@ jobs:
           cp index.html *-dubai.html admin.html style.css app.js search.json sitemap.xml robots.txt CNAME .nojekyll _site/
           cp -r images _site/
 
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: "_site"
 
