@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Owner Admin — Fast Vape Delivery Dubai</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0B0B0F">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0B0B0F;color:#eee;font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;min-height:100vh}
+a{color:#10B981;text-decoration:none}
+button,input,select,textarea{font:inherit}
+.wrap{max-width:1080px;margin:auto;padding:16px}
+.topbar{position:sticky;top:0;z-index:50;background:#101016f2;backdrop-filter:blur(8px);border-bottom:1.5px solid #F59E0B55}
+.topbar-in{max-width:1080px;margin:auto;padding:10px 16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:15px;color:#F59E0B}
+.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border-radius:8px;border:1px solid #333;background:#1a1a24;color:#eee;font-weight:600;cursor:pointer;font-size:14px}
+.btn:hover{border-color:#555;background:#222230}
+.btn.g{background:#10B981;border-color:#10B981;color:#fff}.btn.g:hover{background:#0ea371}
+.btn.gold{background:#F59E0B;border-color:#F59E0B;color:#000}.btn.gold:hover{background:#d98a07}
+.btn.r{background:#ef444422;border-color:#ef444466;color:#fca5a5}.btn.r:hover{background:#ef444444}
+.btn.sm{padding:6px 10px;font-size:12px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.badge{font-size:12px;padding:4px 10px;border-radius:20px;background:#1c1c26;color:#aaa;border:1px solid #333}
+.badge.dirty{background:#F59E0B22;color:#F59E0B;border-color:#F59E0B88}
+.badge.ok{background:#10B98122;color:#10B981;border-color:#10B98188}
+.card{background:#12121a;border:1px solid #262634;border-radius:12px;padding:16px}
+.login-box{max-width:460px;margin:60px auto;background:#12121a;border:1.5px solid #F59E0B66;border-radius:14px;padding:24px}
+.login-box h1{margin:0 0 6px;font-size:22px;color:#F59E0B}
+.login-box p{color:#aaa;font-size:13px;margin:0 0 16px}
+label{display:block;font-size:13px;font-weight:600;color:#ccc;margin:12px 0 4px}
+input[type=text],input[type=password],input[type=number],select,textarea{width:100%;padding:10px 12px;border-radius:8px;border:1px solid #333;background:#0B0B0F;color:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#10B981}
+textarea{min-height:80px;resize:vertical}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:16px;border-bottom:1px solid #222}
+.tab{padding:9px 14px;border-radius:8px;border:1px solid transparent;background:none;color:#aaa;font-weight:700;cursor:pointer;white-space:nowrap}
+.tab.on{background:#10B98122;color:#10B981;border-color:#10B98166}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pill{padding:6px 12px;border-radius:20px;border:1px solid #333;background:#14141e;color:#bbb;font-size:13px;cursor:pointer}
+.pill.on{background:#F59E0B;color:#000;border-color:#F59E0B;font-weight:700}
+.pgrid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.pcard{background:#12121a;border:1px solid #262634;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.pcard img{width:100%;aspect-ratio:1;object-fit:contain;background:#08080c;border-radius:8px;border:1px solid #222}
+.pcard .cat-tag{font-size:11px;color:#F59E0B;font-weight:700;text-transform:uppercase}
+.pcard h3{margin:0;font-size:16px}
+.pcard .pr{font-size:20px;font-weight:800;color:#10B981}
+.pcard .row{display:flex;gap:6px;margin-top:auto}
+.pcard .row .btn{flex:1}
+.modal{position:fixed;inset:0;z-index:100;background:#000c;display:none;align-items:center;justify-content:center;padding:16px;overflow-y:auto}
+.modal.on{display:flex}
+.modal-in{background:#14141e;border:1.5px solid #F59E0B88;border-radius:14px;padding:20px;width:100%;max-width:500px;max-height:92vh;overflow-y:auto}
+.modal-in h2{margin:0 0 10px;font-size:19px;color:#F59E0B}
+.prev{width:140px;height:140px;object-fit:contain;background:#08080c;border:1px solid #333;border-radius:10px;margin-top:8px}
+.prev.wide{width:100%;height:120px;object-fit:cover}
+.grid2{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:700px){.grid2{grid-template-columns:1fr 1fr}}
+.toast{position:fixed;bottom:16px;right:16px;left:16px;max-width:440px;margin:auto;z-index:200;background:#161622;border:1.5px solid #10B981;color:#fff;padding:12px 16px;border-radius:10px;box-shadow:0 8px 30px #000a;display:none;font-size:14px}
+.toast.err{border-color:#ef4444;color:#fecaca}
+.toast.on{display:block}
+.hint{font-size:12px;color:#888;margin-top:4px}
+details.help{margin-top:14px;font-size:12px;color:#aaa;border-top:1px solid #262634;padding-top:10px}
+details.help summary{cursor:pointer;color:#F59E0B;font-weight:600}
+details.help ol{padding-left:18px;margin:8px 0 0}
+.faq-item{background:#12121a;border:1px solid #262634;border-radius:10px;padding:12px;margin-bottom:10px}
+</style>
+</head>
+<body>
+
+<div id="loginView" class="wrap">
+  <div class="login-box">
+    <h1>🔐 Owner Admin Panel</h1>
+    <p>Manage products, prices, photos, and settings for <strong>fastvapedeliverydubai.com</strong>.</p>
+    <label for="tokenInput">Owner Access Key (GitHub Token)</label>
+    <input id="tokenInput" type="password" placeholder="github_pat_..." autocomplete="off">
+    <button id="loginBtn" class="btn g" style="width:100%;margin-top:14px;padding:12px">Sign In to Admin</button>
+    <p id="loginErr" class="hint" style="color:#fca5a5"></p>
+    <details class="help">
+      <summary>How to get your Owner Access Key (1-time setup)</summary>
+      <ol>
+        <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub Fine-Grained Tokens</a>.</li>
+        <li>Name it <code>FastVape Admin</code>, set expiration to <strong>No expiration</strong> (or 1 year).</li>
+        <li>Under <strong>Repository access</strong>, select <strong>Only select repositories → fastvapedeliverydubai</strong>.</li>
+        <li>Under <strong>Repository permissions</strong>, set <strong>Contents</strong> to <strong>Read and write</strong> (and <strong>Actions</strong> to <strong>Read-only</strong>).</li>
+        <li>Click <strong>Generate token</strong>, copy it, and paste it above. Your browser remembers it automatically.</li>
+      </ol>
+    </details>
+  </div>
+</div>
+
+<div id="appView" hidden>
+  <div class="topbar">
+    <div class="topbar-in">
+      <div class="brand">⚡ FAST VAPE ADMIN</div>
+      <div class="actions">
+        <span id="statusBadge" class="badge ok">Loaded</span>
+        <button id="saveBtn" class="btn g" disabled>🚀 Save &amp; Publish Live</button>
+        <a class="btn sm" href="./" target="_blank">View Site ↗</a>
+        <button id="logoutBtn" class="btn sm r">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="tabs">
+      <button class="tab on" data-tab="products">📦 Products</button>
+      <button class="tab" data-tab="categories">📂 Categories &amp; SEO</button>
+      <button class="tab" data-tab="settings">⚙️ Site Settings</button>
+      <button class="tab" data-tab="faq">❓ FAQ</button>
+    </div>
+
+    <section id="tab-products">
+      <div class="toolbar">
+        <div id="catPills" class="pills"></div>
+        <div style="display:flex;gap:8px;flex:1;max-width:360px">
+          <input id="pSearch" type="text" placeholder="Search product...">
+          <button id="addProdBtn" class="btn gold" style="white-space:nowrap">+ Add Product</button>
+        </div>
+      </div>
+      <div id="prodGrid" class="pgrid"></div>
+    </section>
+
+    <section id="tab-categories" hidden>
+      <div id="catList" class="grid2"></div>
+    </section>
+
+    <section id="tab-settings" hidden>
+      <div class="card">
+        <div class="grid2">
+          <div>
+            <label>Site Name (Header)</label>
+            <input id="s_site_name" type="text">
+          </div>
+          <div>
+            <label>Main Heading (Domain)</label>
+            <input id="s_domain_heading" type="text">
+          </div>
+          <div>
+            <label>Phone Number (Display)</label>
+            <input id="s_phone_display" type="text" placeholder="052 362 3205">
+          </div>
+          <div>
+            <label>WhatsApp / Call Digits (with country code)</label>
+            <input id="s_phone_wa" type="text" placeholder="971523623205">
+          </div>
+        </div>
+        <label>Top Sticky Announcement Bar</label>
+        <input id="s_announcement" type="text">
+        <label>Hero Subtitle &amp; Delivery Offer</label>
+        <input id="s_hero_subtitle" type="text">
+        <label>In-Stock Brands Headline (comma-separated)</label>
+        <textarea id="s_brands"></textarea>
+        <div class="grid2">
+          <div>
+            <label>Home SEO Meta Title</label>
+            <input id="s_home_title" type="text">
+          </div>
+          <div>
+            <label>Google Analytics 4 ID</label>
+            <input id="s_ga_id" type="text" placeholder="G-XXXXXXXXXX">
+          </div>
+        </div>
+        <label>Home SEO Meta Description</label>
+        <textarea id="s_home_desc"></textarea>
+      </div>
+    </section>
+
+    <section id="tab-faq" hidden>
+      <div class="toolbar">
+        <h2 style="margin:0;font-size:18px">Frequently Asked Questions</h2>
+        <button id="addFaqBtn" class="btn gold">+ Add FAQ</button>
+      </div>
+      <div id="faqList"></div>
+    </section>
+  </div>
+</div>
+
+<!-- Product Add/Edit Modal -->
+<div id="prodModal" class="modal">
+  <div class="modal-in">
+    <h2 id="pmTitle">Add Product</h2>
+    <label>Category</label>
+    <select id="pmCat"></select>
+    <label>Product Name</label>
+    <input id="pmName" type="text" placeholder="e.g. Vaporesso XROS 4">
+    <label>Price (AED)</label>
+    <input id="pmPrice" type="number" min="1" step="1" placeholder="e.g. 89">
+    <label>Product Photo (auto-resized to 800×800 WebP)</label>
+    <input id="pmFile" type="file" accept="image/*">
+    <img id="pmPrev" class="prev" alt="Preview" hidden>
+    <div id="pmImgNote" class="hint"></div>
+    <label>Product Details (optional — leave blank to auto-generate SEO text)</label>
+    <textarea id="pmDetails" placeholder="Leave blank for automatic 60-80 word Dubai SEO description"></textarea>
+    <div style="display:flex;gap:8px;margin-top:16px">
+      <button id="pmSave" class="btn g" style="flex:1">Save Product</button>
+      <button id="pmCancel" class="btn">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+const OWNER = "MuhammadMubeen1", REPO = "fastvapedeliverydubai", BRANCH = "main";
+const API = `https://api.github.com/repos/${OWNER}/${REPO}`;
+let TOKEN = localStorage.getItem("fv_gh_token") || "";
+let DATA = null, DATA_SHA = null, DIRTY = false, ACTIVE_CAT = "all";
+const PENDING_IMAGES = {}; // path -> base64 (no prefix)
+const PREVIEW_URLS = {};   // path -> dataURL for immediate preview
+
+const $ = id => document.getElementById(id);
+const slugify = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "item";
+
+function toast(msg, err = false, ms = 4500) {
+  const t = $("toast");
+  t.textContent = msg;
+  t.className = "toast on" + (err ? " err" : "");
+  clearTimeout(toast._t);
+  if (ms > 0) toast._t = setTimeout(() => t.classList.remove("on"), ms);
+}
+
+function markDirty() {
+  DIRTY = true;
+  $("statusBadge").textContent = "Unsaved changes";
+  $("statusBadge").className = "badge dirty";
+  $("saveBtn").disabled = false;
+}
+
+async function gh(path, opts = {}) {
+  const res = await fetch(API + path, {
+    ...opts,
+    headers: {
+      Authorization: `Bearer ${TOKEN}`,
+      Accept: "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28",
+      ...(opts.headers || {})
+    }
+  });
+  const text = await res.text();
+  let json = null;
+  try { json = JSON.parse(text); } catch {}
+  if (!res.ok) throw new Error((json && json.message) || `GitHub error ${res.status}`);
+  return json;
+}
+
+function b64EncodeUTF8(str) {
+  const bytes = new TextEncoder().encode(str);
+  let bin = "";
+  bytes.forEach(b => bin += String.fromCharCode(b));
+  return btoa(bin);
+}
+
+function b64DecodeUTF8(b64) {
+  const bin = atob(b64.replace(/\s/g, ""));
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new TextDecoder().decode(bytes);
+}
+
+async function resizeToWebP(file, w = 800, h = 800, cover = false) {
+  const img = await new Promise((resolve, reject) => {
+    const i = new Image();
+    i.onload = () => resolve(i);
+    i.onerror = reject;
+    i.src = URL.createObjectURL(file);
+  });
+  const c = document.createElement("canvas");
+  c.width = w; c.height = h;
+  const ctx = c.getContext("2d");
+  ctx.fillStyle = "#0B0B0F";
+  ctx.fillRect(0, 0, w, h);
+  if (cover) {
+    const s = Math.max(w / img.width, h / img.height);
+    const nw = img.width * s, nh = img.height * s;
+    ctx.drawImage(img, (w - nw) / 2, (h - nh) / 2, nw, nh);
+  } else {
+    // Sample corner pixel for clean background fill like make_media.py
+    const tmp = document.createElement("canvas"); tmp.width = 4; tmp.height = 4;
+    const tctx = tmp.getContext("2d"); tctx.drawImage(img, 0, 0, 4, 4);
+    const p = tctx.getImageData(0, 0, 1, 1).data;
+    ctx.fillStyle = `rgb(${p[0]},${p[1]},${p[2]})`;
+    ctx.fillRect(0, 0, w, h);
+    const s = Math.min(w / img.width, h / img.height);
+    const nw = img.width * s, nh = img.height * s;
+    ctx.drawImage(img, (w - nw) / 2, (h - nh) / 2, nw, nh);
+  }
+  URL.revokeObjectURL(img.src);
+  let dataUrl = c.toDataURL("image/webp", 0.86);
+  let ext = "webp";
+  if (!dataUrl.startsWith("data:image/webp")) {
+    dataUrl = c.toDataURL("image/jpeg", 0.88);
+    ext = "jpg";
+  }
+  return { dataUrl, base64: dataUrl.split(",")[1], ext };
+}
+
+async function loadFromGitHub() {
+  const file = await gh(`/contents/data.json?ref=${BRANCH}&t=${Date.now()}`);
+  DATA_SHA = file.sha;
+  DATA = JSON.parse(b64DecodeUTF8(file.content));
+  DIRTY = false;
+  $("statusBadge").textContent = "Synced";
+  $("statusBadge").className = "badge ok";
+  $("saveBtn").disabled = true;
+  renderAll();
+}
+
+async function login(token) {
+  TOKEN = token.trim();
+  if (!TOKEN) { $("loginErr").textContent = "Please paste your Owner Access Key."; return; }
+  $("loginBtn").disabled = true;
+  $("loginBtn").textContent = "Connecting...";
+  $("loginErr").textContent = "";
+  try {
+    const repo = await gh("");
+    if (repo.permissions && repo.permissions.push === false) {
+      throw new Error("This token does not have write permission to Contents.");
+    }
+    await loadFromGitHub();
+    localStorage.setItem("fv_gh_token", TOKEN);
+    $("loginView").hidden = true;
+    $("appView").hidden = false;
+  } catch (e) {
+    $("loginErr").textContent = "Login failed: " + e.message;
+    localStorage.removeItem("fv_gh_token");
+  } finally {
+    $("loginBtn").disabled = false;
+    $("loginBtn").textContent = "Sign In to Admin";
+  }
+}
+
+function imgSrc(path, fallback) {
+  if (path && PREVIEW_URLS[path]) return PREVIEW_URLS[path];
+  return (path || fallback) + "?v=" + (DATA_SHA ? DATA_SHA.slice(0, 6) : "1");
+}
+
+function renderAll() {
+  renderPills();
+  renderProducts();
+  renderCategories();
+  renderSettings();
+  renderFaq();
+}
+
+function renderPills() {
+  const el = $("catPills");
+  el.innerHTML = "";
+  const allBtn = document.createElement("button");
+  allBtn.className = "pill" + (ACTIVE_CAT === "all" ? " on" : "");
+  const total = DATA.categories.reduce((a, c) => a + c.items.length, 0);
+  allBtn.textContent = `All (${total})`;
+  allBtn.onclick = () => { ACTIVE_CAT = "all"; renderPills(); renderProducts(); };
+  el.appendChild(allBtn);
+
+  DATA.categories.forEach((c, idx) => {
+    const b = document.createElement("button");
+    b.className = "pill" + (ACTIVE_CAT === idx ? " on" : "");
+    b.textContent = `${c.short} (${c.items.length})`;
+    b.onclick = () => { ACTIVE_CAT = idx; renderPills(); renderProducts(); };
+    el.appendChild(b);
+  });
+}
+
+function renderProducts() {
+  const q = $("pSearch").value.toLowerCase().trim();
+  const grid = $("prodGrid");
+  grid.innerHTML = "";
+  DATA.categories.forEach((cat, ci) => {
+    if (ACTIVE_CAT !== "all" && ACTIVE_CAT !== ci) return;
+    cat.items.forEach((item, ii) => {
+      if (q && !item.name.toLowerCase().includes(q) && !cat.short.toLowerCase().includes(q)) return;
+      const card = document.createElement("div");
+      card.className = "pcard";
+      const src = imgSrc(item.img, cat.card_img || `images/${cat.img}.webp`);
+      card.innerHTML = `
+        <img src="${src}" alt="">
+        <div class="cat-tag">${cat.short}</div>
+        <h3></h3>
+        <div class="pr">${item.price} AED</div>
+        <div class="row">
+          <button class="btn sm" data-act="edit">✏️ Edit</button>
+          <button class="btn sm" data-act="up" title="Move up" ${ii === 0 ? "disabled" : ""}>↑</button>
+          <button class="btn sm" data-act="down" title="Move down" ${ii === cat.items.length - 1 ? "disabled" : ""}>↓</button>
+          <button class="btn sm r" data-act="del" title="Delete">🗑</button>
+        </div>`;
+      card.querySelector("h3").textContent = item.name;
+      card.querySelector('[data-act="edit"]').onclick = () => openProdModal(ci, ii);
+      card.querySelector('[data-act="up"]').onclick = () => {
+        [cat.items[ii - 1], cat.items[ii]] = [cat.items[ii], cat.items[ii - 1]];
+        markDirty(); renderProducts();
+      };
+      card.querySelector('[data-act="down"]').onclick = () => {
+        [cat.items[ii + 1], cat.items[ii]] = [cat.items[ii], cat.items[ii + 1]];
+        markDirty(); renderProducts();
+      };
+      card.querySelector('[data-act="del"]').onclick = () => {
+        if (!confirm(`Delete "${item.name}"?`)) return;
+        cat.items.splice(ii, 1);
+        markDirty(); renderPills(); renderProducts();
+      };
+      grid.appendChild(card);
+    });
+  });
+}
+
+let EDIT_REF = null; // null = new, or {ci, ii}
+let MODAL_NEW_IMG = null;
+
+function openProdModal(ci = null, ii = null) {
+  EDIT_REF = ci === null ? null : { ci, ii };
+  MODAL_NEW_IMG = null;
+  $("pmFile").value = "";
+  const sel = $("pmCat");
+  sel.innerHTML = DATA.categories.map((c, idx) => `<option value="${idx}">${c.short}</option>`).join("");
+  if (EDIT_REF) {
+    const item = DATA.categories[ci].items[ii];
+    $("pmTitle").textContent = "Edit Product";
+    sel.value = String(ci);
+    $("pmName").value = item.name;
+    $("pmPrice").value = item.price;
+    $("pmDetails").value = item.details || "";
+    const src = imgSrc(item.img, DATA.categories[ci].card_img);
+    $("pmPrev").src = src; $("pmPrev").hidden = false;
+    $("pmImgNote").textContent = item.img ? `Current: ${item.img}` : "Using category fallback image — upload a photo to set a real product image.";
+  } else {
+    $("pmTitle").textContent = "Add New Product";
+    sel.value = ACTIVE_CAT === "all" ? "0" : String(ACTIVE_CAT);
+    $("pmName").value = "";
+    $("pmPrice").value = "";
+    $("pmDetails").value = "";
+    $("pmPrev").hidden = true;
+    $("pmImgNote").textContent = "Upload a photo from your phone or computer.";
+  }
+  $("prodModal").classList.add("on");
+}
+
+$("pmFile").onchange = async e => {
+  const f = e.target.files[0];
+  if (!f) return;
+  $("pmImgNote").textContent = "Optimizing image to 800×800 WebP...";
+  try {
+    MODAL_NEW_IMG = await resizeToWebP(f, 800, 800, false);
+    $("pmPrev").src = MODAL_NEW_IMG.dataUrl;
+    $("pmPrev").hidden = false;
+    $("pmImgNote").textContent = `Ready to upload (${Math.round(MODAL_NEW_IMG.base64.length * 0.75 / 1024)} KB ${MODAL_NEW_IMG.ext.toUpperCase()})`;
+  } catch (err) {
+    $("pmImgNote").textContent = "Could not read image: " + err.message;
+  }
+};
+
+$("pmCancel").onclick = () => $("prodModal").classList.remove("on");
+$("pmSave").onclick = () => {
+  const newCi = parseInt($("pmCat").value, 10);
+  const name = $("pmName").value.trim();
+  const price = parseInt($("pmPrice").value, 10);
+  const details = $("pmDetails").value.trim();
+  if (!name) return toast("Please enter a product name.", true);
+  if (!price || price < 1) return toast("Please enter a valid price in AED.", true);
+
+  let imgPath = EDIT_REF ? (DATA.categories[EDIT_REF.ci].items[EDIT_REF.ii].img || "") : "";
+  if (MODAL_NEW_IMG) {
+    imgPath = `images/products/${slugify(name)}-${Date.now().toString(36)}.${MODAL_NEW_IMG.ext}`;
+    PENDING_IMAGES[imgPath] = MODAL_NEW_IMG.base64;
+    PREVIEW_URLS[imgPath] = MODAL_NEW_IMG.dataUrl;
+  }
+  const obj = { name, price, img: imgPath, details };
+  if (EDIT_REF) {
+    if (EDIT_REF.ci === newCi) {
+      DATA.categories[newCi].items[EDIT_REF.ii] = obj;
+    } else {
+      DATA.categories[EDIT_REF.ci].items.splice(EDIT_REF.ii, 1);
+      DATA.categories[newCi].items.push(obj);
+    }
+  } else {
+    DATA.categories[newCi].items.unshift(obj);
+  }
+  $("prodModal").classList.remove("on");
+  markDirty(); renderPills(); renderProducts();
+  toast(`Updated "${name}" — click Save & Publish Live when ready.`);
+};
+
+function renderCategories() {
+  const el = $("catList");
+  el.innerHTML = "";
+  DATA.categories.forEach((c, idx) => {
+    const box = document.createElement("div");
+    box.className = "card";
+    const cimg = c.card_img || `images/${c.img}.webp`;
+    box.innerHTML = `
+      <img class="prev wide" src="${imgSrc(cimg, cimg)}" alt="">
+      <label>Category Card Image (optional upload)</label>
+      <input type="file" accept="image/*" data-f="img">
+      <label>Display Name</label><input type="text" data-f="name">
+      <label>Badge (optional)</label><input type="text" data-f="badge" placeholder="e.g. 🔥 Strong 5%">
+      <label>Page H1 Heading</label><input type="text" data-f="h1">
+      <label>SEO Meta Title</label><input type="text" data-f="title">
+      <label>SEO Meta Description</label><textarea data-f="desc"></textarea>`;
+    ["name", "badge", "h1", "title", "desc"].forEach(k => {
+      const inp = box.querySelector(`[data-f="${k}"]`);
+      inp.value = c[k] || "";
+      inp.oninput = () => { c[k] = inp.value; markDirty(); };
+    });
+    box.querySelector('[data-f="img"]').onchange = async e => {
+      const f = e.target.files[0]; if (!f) return;
+      const w = c.img === "pod" ? 1800 : 1200, h = c.img === "pod" ? 560 : 480;
+      const res = await resizeToWebP(f, w, h, true);
+      const path = `images/${c.img}-${Date.now().toString(36)}.${res.ext}`;
+      PENDING_IMAGES[path] = res.base64;
+      PREVIEW_URLS[path] = res.dataUrl;
+      c.card_img = path;
+      box.querySelector("img").src = res.dataUrl;
+      markDirty();
+      toast(`Category image ready for ${c.short}`);
+    };
+    el.appendChild(box);
+  });
+}
+
+function renderSettings() {
+  const s = DATA.settings;
+  const map = ["site_name", "domain_heading", "phone_display", "phone_wa", "announcement", "hero_subtitle", "home_title", "home_desc", "ga_id"];
+  map.forEach(k => {
+    const el = $("s_" + k);
+    el.value = s[k] || "";
+    el.oninput = () => { s[k] = el.value; markDirty(); };
+  });
+  $("s_brands").value = (s.brands || []).join(", ");
+  $("s_brands").oninput = () => {
+    s.brands = $("s_brands").value.split(",").map(x => x.trim()).filter(Boolean);
+    markDirty();
+  };
+}
+
+function renderFaq() {
+  const el = $("faqList");
+  el.innerHTML = "";
+  DATA.faq.forEach((f, idx) => {
+    const d = document.createElement("div");
+    d.className = "faq-item";
+    d.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <strong style="color:#F59E0B">Question #${idx + 1}</strong>
+        <button class="btn sm r">Delete</button>
+      </div>
+      <label>Question</label><input type="text" data-k="q">
+      <label>Answer</label><textarea data-k="a"></textarea>`;
+    d.querySelector('[data-k="q"]').value = f.q;
+    d.querySelector('[data-k="a"]').value = f.a;
+    d.querySelector('[data-k="q"]').oninput = e => { f.q = e.target.value; markDirty(); };
+    d.querySelector('[data-k="a"]').oninput = e => { f.a = e.target.value; markDirty(); };
+    d.querySelector("button").onclick = () => {
+      DATA.faq.splice(idx, 1); markDirty(); renderFaq();
+    };
+    el.appendChild(d);
+  });
+}
+
+$("addFaqBtn").onclick = () => {
+  DATA.faq.push({ q: "", a: "" }); markDirty(); renderFaq();
+};
+
+async function putFile(path, base64Content, message, knownSha = null) {
+  let sha = knownSha;
+  if (!sha) {
+    try {
+      const existing = await gh(`/contents/${path}?ref=${BRANCH}`);
+      sha = existing.sha;
+    } catch {}
+  }
+  const body = { message, content: base64Content, branch: BRANCH };
+  if (sha) body.sha = sha;
+  return gh(`/contents/${path}`, {
+    method: "PUT",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body)
+  });
+}
+
+async function publish() {
+  const btn = $("saveBtn");
+  btn.disabled = true;
+  $("statusBadge").textContent = "Publishing...";
+  $("statusBadge").className = "badge dirty";
+  try {
+    const imgPaths = Object.keys(PENDING_IMAGES);
+    for (let i = 0; i < imgPaths.length; i++) {
+      const p = imgPaths[i];
+      toast(`Uploading image ${i + 1}/${imgPaths.length}...`, false, 0);
+      await putFile(p, PENDING_IMAGES[p], `Admin: upload ${p}`);
+      delete PENDING_IMAGES[p];
+    }
+    toast("Saving website data...", false, 0);
+    const jsonStr = JSON.stringify(DATA, null, 2) + "\n";
+    const res = await putFile("data.json", b64EncodeUTF8(jsonStr), "Admin: update products/settings", DATA_SHA);
+    DATA_SHA = res.content.sha;
+    DIRTY = false;
+    $("statusBadge").textContent = "Rebuilding live site (~30s)...";
+    toast("Saved! GitHub is rebuilding fastvapedeliverydubai.com (~30 seconds)...", false, 8000);
+    pollDeploy();
+  } catch (e) {
+    toast("Publish failed: " + e.message, true, 8000);
+    $("statusBadge").textContent = "Save failed";
+    btn.disabled = false;
+  }
+}
+
+async function pollDeploy() {
+  for (let i = 0; i < 18; i++) {
+    await new Promise(r => setTimeout(r, 5000));
+    try {
+      const runs = await gh(`/actions/runs?per_page=1&branch=${BRANCH}`);
+      const run = runs.workflow_runs && runs.workflow_runs[0];
+      if (!run) break;
+      if (run.status === "completed") {
+        if (run.conclusion === "success") {
+          $("statusBadge").textContent = "✅ Live!";
+          $("statusBadge").className = "badge ok";
+          toast("✅ Changes are now LIVE on fastvapedeliverydubai.com!", false, 6000);
+        } else {
+          $("statusBadge").textContent = "Build issue";
+          toast("Build finished with status: " + run.conclusion, true, 8000);
+        }
+        return;
+      }
+    } catch { break; }
+  }
+  $("statusBadge").textContent = "Saved";
+  $("statusBadge").className = "badge ok";
+}
+
+// Wire events
+$("loginBtn").onclick = () => login($("tokenInput").value);
+$("tokenInput").onkeydown = e => { if (e.key === "Enter") login($("tokenInput").value); };
+$("logoutBtn").onclick = () => {
+  if (DIRTY && !confirm("You have unsaved changes. Logout anyway?")) return;
+  localStorage.removeItem("fv_gh_token");
+  location.reload();
+};
+$("saveBtn").onclick = publish;
+$("addProdBtn").onclick = () => openProdModal();
+$("pSearch").oninput = renderProducts;
+document.querySelectorAll(".tab").forEach(t => {
+  t.onclick = () => {
+    document.querySelectorAll(".tab").forEach(x => x.classList.remove("on"));
+    t.classList.add("on");
+    ["products", "categories", "settings", "faq"].forEach(k => $("tab-" + k).hidden = t.dataset.tab !== k);
+  };
+});
+
+if (TOKEN) login(TOKEN);
+</script>
+</body>
+</html>

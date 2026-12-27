@@ -1,0 +1,150 @@
+{
+  "settings": {
+    "domain": "https://fastvapedeliverydubai.com",
+    "site_name": "FAST VAPE DELIVERY DUBAI",
+    "domain_heading": "fastvapedeliverydubai.com",
+    "phone_display": "052 362 3205",
+    "phone_wa": "971523623205",
+    "announcement": "✅ 100% Authentic Original Products | 💳 Cash, Card & Bank Transfer | 🚚 Free Delivery on Box & Bulk Orders",
+    "hero_subtitle": "🚚 FREE Delivery on Full Box & Bulk Orders (No Delivery Charge!) | ⚡ 29-Minute Express Delivery Across Dubai | Call / WhatsApp: 052 362 3205",
+    "home_title": "Fast Vape Delivery Dubai | 29-Min Express Delivery & Best Prices",
+    "home_desc": "Order 100% authentic vapes in Dubai with 29-minute express delivery. Al Fakher Crown Bar, Elf Bar, Vozol, Pod Systems & more. Free delivery on box & bulk orders! Call/WhatsApp: 052 362 3205.",
+    "ga_id": "G-XXXXXXXXXX",
+    "brands": [
+      "Elf Bar", "Vozol", "Ghost", "Al Fakher Crown Bar", "HQD", "Geek Bar", "Waka",
+      "Pod Salt", "Nasty", "Silvaper", "Lost Mary", "Tugboat", "Yuoto", "iGet", "Ignite",
+      "Mazaya Shisha Vape", "Kief Shisha Vape", "Vaporesso", "Uwell Caliburn",
+      "OXVA Xlim", "Voopoo", "Pod Systems", "Refillable Vapes", "E-Liquid"
+    ]
+  },
+  "categories": [
+    {
+      "slug": "disposable-vape-dubai",
+      "name": "DISPOSABLE VAPE",
+      "short": "Disposable Vape",
+      "img": "disposable",
+      "card_img": "images/disposable.webp",
+      "badge": "",
+      "title": "Disposable Vape Dubai | Elf Bar, Ghost, HQD – From 39 AED",
+      "desc": "Buy authentic disposable vape in Dubai: Elf Bar, Ghost, HQD, Pod Salt, Geek Bar Pulse from 39 AED. 29-minute delivery. Free on box & bulk orders. Call 052 362 3205.",
+      "h1": "Disposable Vape Dubai – Original Brands, 29-Min Delivery",
+      "nic": "up to 2% nicotine",
+      "items": [
+        { "name": "Elf Bar BC10000", "price": 39, "img": "images/products/elf-bar-bc10k.webp", "details": "" },
+        { "name": "Ghost Pro 3500 Puffs", "price": 39, "img": "images/products/ghost-pro-3500.webp", "details": "" },
+        { "name": "HQD Cuvie Slick 6000 Puffs 2%", "price": 44, "img": "images/products/hqd-6000.webp", "details": "" },
+        { "name": "Pod Salt 10K Puffs", "price": 44, "img": "images/products/pod-salt-10k.webp", "details": "" },
+        { "name": "Nasty 8K", "price": 39, "img": "images/products/nasty-8k.webp", "details": "" },
+        { "name": "Waka 50K 2%", "price": 49, "img": "images/products/waka-50k-2.webp", "details": "" },
+        { "name": "Silvaper SV 24K", "price": 39, "img": "images/products/silvaper-sv-24k.webp", "details": "" },
+        { "name": "Geek Bar Pulse", "price": 49, "img": "images/products/geek-bar-pulse.webp", "details": "" }
+      ]
+    },
+    {
+      "slug": "strong-vape-dubai",
+      "name": "STRONG VAPE (5% NICOTINE)",
+      "short": "Strong Vape",
+      "img": "strong",
+      "card_img": "images/strong.webp",
+      "badge": "🔥 Strong 5%",
+      "title": "Strong Vape Dubai | 5% Nicotine Vozol, Lost Mary – 29 AED+",
+      "desc": "Order strong 5% nicotine vapes in Dubai: Vozol, Waka, Tugboat, Yuoto, Lost Mary, Elf Bar Ice King, iGet & Ignite from 29 AED. Express 29-min delivery. WhatsApp now.",
+      "h1": "Strong Vape Dubai – 5% Nicotine Original Devices",
+      "nic": "5% nicotine",
+      "items": [
+        { "name": "Vozol Star 40K", "price": 44, "img": "images/products/vozol-star-40k.webp", "details": "" },
+        { "name": "Waka 50K", "price": 49, "img": "images/products/waka-50k.webp", "details": "" },
+        { "name": "Tugboat 12K", "price": 39, "img": "images/products/tugboat-12k.webp", "details": "" },
+        { "name": "Yuoto 2500 Puffs", "price": 29, "img": "images/products/yuoto-2500.webp", "details": "" },
+        { "name": "HQD 1200 Puffs Black Ice", "price": 29, "img": "images/products/hqd-1200-black-ice.webp", "details": "" },
+        { "name": "Lost Mary 35K", "price": 44, "img": "images/products/lost-mary-35k.webp", "details": "" },
+        { "name": "Elf Bar Ice King 30K / 40K", "price": 49, "img": "images/products/elf-bar-ice-king.webp", "details": "" },
+        { "name": "iGet Bar Pro", "price": 49, "img": "images/products/iget-bar-pro.webp", "details": "" },
+        { "name": "Ignite V300", "price": 54, "img": "images/products/ignite-v300.webp", "details": "" }
+      ]
+    },
+    {
+      "slug": "shisha-crown-bar-dubai",
+      "name": "SHISHA VAPE & CROWN BAR",
+      "short": "Shisha Vape & Crown Bar",
+      "img": "shisha",
+      "card_img": "images/shisha.webp",
+      "badge": "⭐ Best Seller",
+      "title": "Al Fakher Crown Bar Dubai | Shisha Vape 40K–80K | 44 AED+",
+      "desc": "Al Fakher Crown Bar Dubai: 60K, 8K, Crystal 40K, Mazaya 50,000 & 80,000 and Kief 35,000 shisha vapes from 44 AED. 100% original, 29-minute delivery. Call 052 362 3205.",
+      "h1": "Al Fakher Crown Bar & Shisha Vape Dubai",
+      "nic": "shisha-flavour",
+      "items": [
+        { "name": "Al Fakher Crown Bar 60K Shisha Vape", "price": 54, "img": "images/products/crown-bar-60k.webp", "details": "" },
+        { "name": "Al Fakher Crown Bar 40K Shisha Vape", "price": 49, "img": "images/products/crown-bar-40k.webp", "details": "" },
+        { "name": "Al Fakher Crystal 8K Vape", "price": 44, "img": "images/products/al-fakher-crystal-8k.webp", "details": "" },
+        { "name": "Mazaya Shisha Vape 80K", "price": 54, "img": "images/products/mazaya-80k.webp", "details": "" },
+        { "name": "Mazaya Shisha Vape 50K", "price": 54, "img": "images/products/mazaya-50k.webp", "details": "" },
+        { "name": "Kief Shisha Vape 35K", "price": 49, "img": "images/products/kief-35k.webp", "details": "" }
+      ]
+    },
+    {
+      "slug": "zero-nicotine-dubai",
+      "name": "ZERO NICOTINE VAPE (0%)",
+      "short": "Zero Nicotine Vape",
+      "img": "zero",
+      "card_img": "images/zero.webp",
+      "badge": "🌿 0% Nicotine",
+      "title": "Zero Nicotine Vape Dubai | HQD 0% Nicotine – 59 AED",
+      "desc": "Buy HQD zero nicotine vape in Dubai for 59 AED. 100% nicotine-free, authentic retail box, all popular flavors in stock. Fast 29-minute delivery. WhatsApp 052 362 3205.",
+      "h1": "Zero Nicotine Vape Dubai – 0% Nicotine HQD",
+      "nic": "0% nicotine",
+      "items": [
+        { "name": "HQD Zero Nicotine 8K", "price": 59, "img": "images/products/hqd-zero-8k.webp", "details": "" }
+      ]
+    },
+    {
+      "slug": "pod-system-dubai",
+      "name": "POD SYSTEMS & REFILLABLE VAPES",
+      "short": "Pod Systems & Refillable Vapes",
+      "img": "pod",
+      "card_img": "images/pod.webp",
+      "badge": "",
+      "title": "Pod System Dubai | Vaporesso, Uwell, OXVA, Voopoo – 84 AED+",
+      "desc": "Shop pod systems in Dubai: Vaporesso, Uwell Caliburn, OXVA Xlim and Voopoo from 84 AED. Extra pod free with device, e-liquid available. 29-minute delivery across Dubai.",
+      "h1": "Pod System & Refillable Vape Dubai",
+      "nic": "refillable",
+      "items": [
+        { "name": "Vaporesso", "price": 89, "img": "", "details": "" },
+        { "name": "Uwell Caliburn G5 Lite", "price": 84, "img": "images/products/uwell-caliburn-g5-lite.webp", "details": "" },
+        { "name": "OXVA Xlim", "price": 94, "img": "images/products/oxva-xlim.webp", "details": "" },
+        { "name": "Voopoo Drag 6 Kit", "price": 89, "img": "images/products/voopoo-drag-6.webp", "details": "" }
+      ]
+    }
+  ],
+  "areas": [
+    "Dubai Marina", "Downtown Dubai", "Business Bay", "JLT", "JVC",
+    "Deira", "Bur Dubai", "Al Barsha", "Palm Jumeirah", "Mirdif"
+  ],
+  "faq": [
+    {
+      "q": "How fast is vape delivery in Dubai?",
+      "a": "We offer 29-minute express delivery across Dubai, including Dubai Marina, Downtown, Business Bay, JLT, JVC, Deira, Bur Dubai, Al Barsha, Palm Jumeirah and Mirdif."
+    },
+    {
+      "q": "Are your vapes 100% original?",
+      "a": "Yes. Every product is 100% authentic and sold in its official retail box."
+    },
+    {
+      "q": "Is delivery free?",
+      "a": "Delivery is free on full box and bulk orders. No delivery charge."
+    },
+    {
+      "q": "What payment methods do you accept?",
+      "a": "Cash, card and bank transfer are all accepted."
+    },
+    {
+      "q": "How do I order?",
+      "a": "Tap Order on WhatsApp or call 052 362 3205. Your product and price are auto-filled."
+    },
+    {
+      "q": "Do I need to be 18+?",
+      "a": "Yes. Our products are for adults aged 18 and over only."
+    }
+  ]
+}
